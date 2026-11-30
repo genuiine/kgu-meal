@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T01:18:34+09:00",
+ "generatedAt": "2026-11-30T19:25:28+09:00",
  "cafes": {
   "gamsung": {
    "name": "감성코어",
@@ -56,7 +56,7 @@
     "2026-12-04": {
      "lunch": [
       "쌀밥",
-      "해물순두부",
+      "콩나물국",
       "지코바치킨",
       "(라면사리)",
       "연두부",
@@ -67,7 +67,7 @@
    },
    "weeks": [
     {
-     "pdf": "https://www.kyonggi.ac.kr/data/WAS_DATA/cmmAtchmnfl/TnRstrntMenu/20261127/20261127023628940_e7V1.pdf",
+     "pdf": "https://www.kyonggi.ac.kr/data/WAS_DATA/cmmAtchmnfl/TnRstrntMenu/20261130/20261130013642641_uHx8.pdf",
      "start": "2026-11-30",
      "end": "2026-12-05",
      "note": "재료소진시다른음식으로대체됩니다"
