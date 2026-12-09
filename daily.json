@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T01:28:59+09:00",
+ "generatedAt": "2026-12-09T14:58:59+09:00",
  "cafes": {
   "gamsung": {
    "name": "감성코어",
@@ -35,7 +35,7 @@
     "2026-12-09": {
      "lunch": [
       "쌀밥",
-      "미역국",
+      "오뎅탕",
       "순대볶음",
       "양념두부조림",
       "계절나물",
@@ -60,17 +60,13 @@
       "오징어",
       "야채초무침",
       "매콤어묵볶음",
-      "배추김치",
-      "*특식은넉넉히,",
-      "반찬은평소보다",
-      "한가지적게",
-      "제공합니다!"
+      "배추김치"
      ]
     }
    },
    "weeks": [
     {
-     "pdf": "https://www.kyonggi.ac.kr/data/WAS_DATA/cmmAtchmnfl/TnRstrntMenu/20261204/20261204123807882_v3Dh.pdf",
+     "pdf": "https://www.kyonggi.ac.kr/data/WAS_DATA/cmmAtchmnfl/TnRstrntMenu/20261209/20261209112849918_W2Pl.pdf",
      "start": "2026-12-07",
      "end": "2026-12-12",
      "note": "재료소진시다른음식으로대체됩니다"
