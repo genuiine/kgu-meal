@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T20:00:17+09:00",
+ "generatedAt": "2026-12-13T00:57:59+09:00",
  "cafes": {
   "gamsung": {
    "name": "감성코어",
@@ -106,9 +106,9 @@
      "error": "GET 실패 https://dorm.kyonggi.ac.kr:446/Khostel/mall_main.php?viewform=B0001_foodboard_list: 404 Client Error: Not Found for url: https://dorm.kyonggi.ac.kr:446/Khostel/mall_main.php?viewform=B0001_food"
     },
     {
-     "start": "2026-12-13",
+     "start": "2026-12-20",
      "end": null,
-     "error": "GET 실패 https://dorm.kyonggi.ac.kr:446/Khostel/mall_main.php?viewform=B0001_foodboard_list&gyear=2026&gmonth=12&gday=13: 404 Client Error: Not Found for url: https://dorm.kyonggi.ac.kr:446/Khostel/mall"
+     "error": "GET 실패 https://dorm.kyonggi.ac.kr:446/Khostel/mall_main.php?viewform=B0001_foodboard_list&gyear=2026&gmonth=12&gday=20: 404 Client Error: Not Found for url: https://dorm.kyonggi.ac.kr:446/Khostel/mall"
     }
    ]
   }
